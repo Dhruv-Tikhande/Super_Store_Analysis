@@ -1,0 +1,11 @@
+pandas
+numpy
+scikit-learn
+matplotlib
+seaborn
+joblib
+streamlit
+mlxtend
+prophet                 # for forecasting (facebook/prophet; pip install prophet)
+pmdarima                # optional (ARIMA) but not required if using Prophet
+plotly                  # optional interactive charts
